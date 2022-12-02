@@ -8,5 +8,5 @@
 ## UUU字幕组
 09老师之后接手译制的SU粉丝字幕组，字幕组名称出自S01E28 Space Race中的“Universe & Universe's Universal Space Travel”。  
 UUU字幕组此后一直同步更新到未来篇完结，之后迪幻字幕组也陆续完成了译制。  
-SUF完结之后，UUU字幕组开始精校重制，精校版做到了S02E10 Cry For Help 
+SUF完结之后，UUU字幕组开始精校重制，精校版做到了S02E10 Cry For Help  
 原先未精校的外挂字幕合集见：https://github.com/presisco/susubs
